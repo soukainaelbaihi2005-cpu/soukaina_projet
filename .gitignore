@@ -1,0 +1,41 @@
+# ─── Backend (Maven / Spring Boot) ───────────────────────────────────────────
+backend/target/
+backend/.mvn/
+backend/*.jar
+backend/*.war
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+*.swp
+
+# Spring Boot logs
+*.log
+spring.log
+
+# ─── Frontend (Node / Vite) ───────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+frontend/build/
+
+# ─── OS / Editor ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Misc ────────────────────────────────────────────────────────────────────
+*.bak
+*.tmp
